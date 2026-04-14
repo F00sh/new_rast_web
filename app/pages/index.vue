@@ -1,6 +1,10 @@
+<script setup lang="ts">
+</script>
+
 <template>
-    <Navbar />
-    <Welcome />
-    <About />
-    <Footer />
+  <div class="w-screen h-screen">
+    <main>
+      <HeroSection />
+    </main>
+  </div>
 </template>

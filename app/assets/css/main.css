@@ -1,7 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap");
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
 
 @theme {
-    --font-sans: "Montserrat", sans-serif;
-    --font-heading: "Josefin Sans", sans-serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-heading: "Josefin Sans", sans-serif;
+}
+
+:root {
+  background: #141414;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
 }
