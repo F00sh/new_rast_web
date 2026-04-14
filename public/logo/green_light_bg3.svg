@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 768">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #258957;
+      }
+
+      .st1 {
+        fill: none;
+      }
+
+      .st2 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st1" y="0" width="1024" height="768"/>
+    </clipPath>
+  </defs>
+  <g class="st2">
+    <path class="st0" d="M579.97,220.38C387.42,400.02,122.08,478.95-134.38,438.74-1.85,599.88,197.06,705.71,422.04,713.16c278.72,9.29,527.4-133.49,665.59-354.44-78.18-145.3-202.04-262.95-353.83-331.84-41.17,70.94-92.66,136.42-153.83,193.51"/>
+  </g>
+</svg>
