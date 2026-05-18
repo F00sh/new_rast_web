@@ -3,7 +3,12 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
+  modules: ["@nuxt/image"],
   css: ['./app/assets/css/main.css'],
+  image: {
+    quality: 80,
+    format: ["webp"],
+  },
   vite: {
     plugins: [
       tailwindcss(),

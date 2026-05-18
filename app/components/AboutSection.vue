@@ -1,16 +1,16 @@
 <script setup lang="ts">
 const teamImages = [
   {
-    src: "/images/rast-assets/garden-plan.png",
-    alt: "Planiranje uredenja vrta na radnom stolu s nacrtom i priborom",
+    src: "/images/rast-assets/7.jpg",
+    alt: "Fotografija izvedenog hortikulturnog projekta iz privatne okućnice",
   },
   {
-    src: "/images/rast-assets/tim-na-zadatku.png",
-    alt: "Tim Rast hortikulture na terenu s vozilom, alatom i sadnicama",
+    src: "/images/rast-assets/23.jpg",
+    alt: "Tim Rast hortikulture na terenu tijekom izvedbe radova",
   },
   {
-    src: "/images/rast-assets/17.png",
-    alt: "Uredena kamena okucnica s maslinom i dekorativnim kamenjem",
+    src: "/images/rast-assets/17.jpg",
+    alt: "Uređena kamena okućnica s dekorativnim zelenilom",
   },
 ]
 </script>
@@ -21,13 +21,13 @@ const teamImages = [
       <div class="mx-auto max-w-4xl text-center">
         <p class="text-[0.72rem] uppercase tracking-[0.32em] text-[var(--rast-green)]">O nama</p>
         <h2 class="font-heading mt-4 max-w-3xl text-3xl leading-tight theme-text sm:mx-auto sm:text-4xl">
-          Profesionalan rad na terenu treba se vidjeti i u prostoru i u nacinu na koji je sve organizirano.
+          Iza dobro uređenog vrta stoje dobra procjena, kvalitetna izvedba i red na terenu.
         </h2>
         <p class="mx-auto mt-6 max-w-2xl text-sm leading-8 theme-muted sm:text-base">
-          Rast hortikultura radi na okucnicama, vrtovima i parcelama koje trebaju jasnu kompoziciju, uredniji izgled i odrzavanje koje nije opterecenje nakon zavrsetka radova.
+          Rast hortikultura radi na okućnicama, vrtovima i parcelama koje trebaju jasnu strukturu, zdrav travnjak, promišljenu sadnju i održavanje prilagođeno stvarnim uvjetima na lokaciji.
         </p>
         <p class="mx-auto mt-4 max-w-2xl text-sm leading-8 theme-muted sm:text-base">
-          Pristup pocinje realnom procjenom terena, a zavrsava prostorom koji izgleda smirenije, funkcionira bolje i ostavlja profesionalniji dojam.
+          Svaki zahvat počinje obilaskom i procjenom terena, a završava prostorom koji je lakši za korištenje, održavanje i dugoročno planiranje.
         </p>
       </div>
 
@@ -37,32 +37,38 @@ const teamImages = [
           :key="image.src"
           class="overflow-hidden border theme-border theme-panel"
         >
-          <img
+          <NuxtImg
             :src="image.src"
             :alt="image.alt"
+            width="800"
+            height="900"
+            sizes="(max-width: 639px) 100vw, 33vw"
+            fit="cover"
+            quality="78"
+            format="webp"
             class="h-64 w-full object-cover sm:h-72"
             loading="lazy"
-          >
+          />
         </figure>
       </div>
 
       <aside class="mx-auto mt-10 max-w-3xl">
         <div class="border-t pt-8 text-center theme-border">
           <p class="font-heading text-2xl leading-tight text-[var(--accent-soft)]">
-            "Dobar vrt nije samo ureden. On je jasno promisljen."
+            "Dobar vrt traži plan, mjeru i kvalitetnu izvedbu."
           </p>
           <ul class="mt-8 space-y-5 text-left text-sm leading-7 theme-muted">
             <li class="mx-auto flex max-w-2xl gap-3">
               <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-[var(--rast-accent)]" />
-              <span>Visegodisnje iskustvo u hortikulturi, odrzavanju i krcenju terena.</span>
+              <span>Višegodišnje iskustvo u hortikulturi, održavanju okućnica i pripremi terena.</span>
             </li>
             <li class="mx-auto flex max-w-2xl gap-3">
               <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-[var(--rast-accent)]" />
-              <span>Moderna oprema i pazljiv odnos prema privatnim i poslovnim okucnicama.</span>
+              <span>Pažljiv odnos prema privatnim i poslovnim prostorima te uredna organizacija radova.</span>
             </li>
             <li class="mx-auto flex max-w-2xl gap-3">
               <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-[var(--rast-accent)]" />
-              <span>Radovi prilagodeni stvarnoj upotrebi prostora, ne samo pocetnom vizualnom dojmu.</span>
+              <span>Rješenja prilagođena tlu, namjeni prostora i ritmu održavanja tijekom sezone.</span>
             </li>
           </ul>
         </div>

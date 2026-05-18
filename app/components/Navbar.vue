@@ -120,7 +120,7 @@ onBeforeUnmount(() => {
                   :class="isDark ? 'translate-x-4' : 'translate-x-0'"
                 />
               </span>
-              <span>{{ isDark ? "Dark" : "Light" }}</span>
+              <span>{{ isDark ? "Tamna" : "Svijetla" }}</span>
             </button>
 
             <a :href="siteContact.phoneHref" class="text-sm theme-muted transition hover:text-[var(--rast-accent)]">
@@ -141,7 +141,7 @@ onBeforeUnmount(() => {
                   :class="isDark ? 'translate-x-4' : 'translate-x-0'"
                 />
               </span>
-              <span class="text-xs uppercase tracking-[0.18em]">{{ isDark ? "D" : "L" }}</span>
+              <span class="text-xs uppercase tracking-[0.18em]">{{ isDark ? "T" : "S" }}</span>
             </button>
 
             <button

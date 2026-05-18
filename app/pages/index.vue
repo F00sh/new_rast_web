@@ -1,9 +1,9 @@
 <script setup lang="ts">
 useSeoMeta({
   title: "Rast hortikultura | Hortikultura i uređenje okućnica u Zagrebu",
-  description: "Rast hortikultura radi uređenje okućnica, košnju trave, krčenje terena, navodnjavanje i održavanje dvorišta u Zagrebu i okolici.",
+  description: "Rast hortikultura pruža uređenje okućnica, košnju trave, krčenje terena, navodnjavanje i održavanje dvorišta u Zagrebu i okolici.",
   ogTitle: "Rast hortikultura | Zagreb i okolica",
-  ogDescription: "Profesionalna hortikultura i uređenje okućnica s fokusom na uredan rezultat i jednostavno održavanje.",
+  ogDescription: "Pouzdani hortikulturni radovi za privatne i poslovne prostore, od pripreme terena do završnog uređenja.",
   twitterCard: "summary_large_image",
 })
 
