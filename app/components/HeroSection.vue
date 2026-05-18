@@ -3,28 +3,28 @@ import { onBeforeUnmount, onMounted, ref } from "vue"
 import { siteContact } from "~/data/site"
 
 const studioNotes = [
-  "Uređenje okućnica",
-  "Košnja i održavanje",
-  "Krčenje terena",
+  "Uredenje okucnica",
+  "Kosnja i odrzavanje",
+  "Krcenje terena",
   "Navodnjavanje",
 ]
 
 const heroImages = [
   {
-    src: "https://images.pexels.com/photos/25972319/pexels-photo-25972319.jpeg?cs=srgb&dl=pexels-enrique-25972319.jpg&fm=jpg",
-    alt: "Uređena vrtna terasa i dvorište s bogatim zelenilom",
+    src: "/images/rast-assets/2.png",
+    alt: "Novo postavljen travnjak izmedu objekata u uredeno pripremljenoj okucnici",
   },
   {
-    src: "https://images.pexels.com/photos/37031107/pexels-photo-37031107.jpeg?cs=srgb&dl=pexels-neville-hawkins-558322852-37031107.jpg&fm=jpg",
-    alt: "Vrtna staza kroz gusto zelenilo i cvjetni vrt",
+    src: "/images/rast-assets/4.png",
+    alt: "Uredena travnata povrsina uz ogradu i kolni ulaz nakon hortikulturnih radova",
   },
   {
-    src: "https://images.pexels.com/photos/12030367/pexels-photo-12030367.jpeg?cs=srgb&dl=pexels-alexquezada-12030367.jpg&fm=jpg",
-    alt: "Uređeni grmovi i miran vrtni prolaz",
+    src: "/images/rast-assets/5.png",
+    alt: "Zavrseni travnjak i uredeni rubovi dvorista uz terasu i pristupnu zonu",
   },
   {
-    src: "https://images.pexels.com/photos/6728933/pexels-photo-6728933.jpeg?cs=srgb&dl=pexels-magic-k-24827758-6728933.jpg&fm=jpg",
-    alt: "Košnja trave na sunčanom dvorištu",
+    src: "/images/rast-assets/1.png",
+    alt: "Uska zelena zona s novim travnjakom i kamenim rubom uz objekt",
   },
 ]
 
@@ -77,7 +77,7 @@ onBeforeUnmount(() => {
             i radovi koji ne djeluju improvizirano.
           </h1>
           <p class="mx-auto mt-6 max-w-2xl text-base leading-8 theme-text sm:text-lg">
-            {{ siteContact.companyName }} pristupa okućnici kao cjelini: izgled, funkcija i održavanje moraju biti usklađeni, bez viška elemenata i bez nejasnog procesa na terenu.
+            {{ siteContact.companyName }} pristupa okucnici kao cjelini: izgled, funkcija i odrzavanje moraju biti uskladeni, bez viska elemenata i bez nejasnog procesa na terenu.
           </p>
 
           <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-center">
@@ -91,7 +91,7 @@ onBeforeUnmount(() => {
               to="/#kontakt"
               class="inline-flex min-h-12 items-center justify-center border border-[var(--rast-accent)] px-6 text-sm font-medium uppercase tracking-[0.16em] theme-text transition hover:bg-[var(--rast-accent)] hover:text-[var(--button-contrast)]"
             >
-              Pošaljite upit
+              Posaljite upit
             </NuxtLink>
           </div>
         </div>
@@ -100,7 +100,7 @@ onBeforeUnmount(() => {
           <div class="text-center">
             <p class="text-[0.7rem] uppercase tracking-[0.32em] theme-soft">Landscape studio pristup</p>
             <p class="mx-auto mt-5 max-w-2xl text-sm leading-8 theme-muted">
-              Uređenje okućnica, košnja trave, krčenje terena i navodnjavanje za prostore koji trebaju mirniji vizualni ritam i jasniju organizaciju.
+              Uredenje okucnica, kosnja trave, krcenje terena i navodnjavanje za prostore koji trebaju mirniji vizualni ritam i jasniju organizaciju.
             </p>
 
             <ul class="mt-7 grid gap-3 border-t pt-6 text-sm theme-muted theme-border sm:grid-cols-2">
@@ -113,7 +113,7 @@ onBeforeUnmount(() => {
             <div class="mx-auto mt-8 max-w-xl border-t pt-6 theme-border">
               <p class="font-heading text-2xl theme-text">{{ siteContact.serviceArea }}</p>
               <p class="mt-2 text-sm leading-7 theme-soft">
-                Izlazak na teren, procjena i dogovor radova prema stvarnom stanju parcele ili dvorišta.
+                Izlazak na teren, procjena i dogovor radova prema stvarnom stanju parcele ili dvorista.
               </p>
             </div>
           </div>

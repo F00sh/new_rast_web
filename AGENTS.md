@@ -59,6 +59,7 @@
 - implementirati lazy loading za slike u galeriji
 - koristiti Nuxt Image komponentu za optimizaciju slika
 - implementirati dark mode opciju (toggle u headeru)
+- glass efekt u navigaciji mora biti konzistentan izmedu mobile i desktop prikaza
 - koristiti Nuxt Content modul za upravljanje tekstom i SEO meta tagovima
 - redovito testirati na različitim uređajima (mobile, tablet, desktop)
 - koristiti Nuxt i18n modul za podršku više jezika (hrvatski, engleski)
